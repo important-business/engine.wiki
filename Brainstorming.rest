@@ -114,18 +114,18 @@ Down to business!
 
     * Turn based
 
-Levels/World
+* Levels/World
 
-* How is the world built?
+  * How is the world built?
 
-  * By hand (The way that Mom used to make 'em)
-  * Procedural
+    * By hand (The way that Mom used to make 'em)
+    * Procedural
 
-* What do levels look like?
+  * What do levels look like?
 
-  * Open outdoor area
-  * Dungeons
-  * etc.
+    * Open outdoor area
+    * Dungeons
+    * etc.
 
 * Things that would be fun to do
 
