@@ -1,0 +1,130 @@
+Overview
+========
+This is really just a list of things that we should think about if we want to do a game engine project. I also wanted to play around with reStructuredText.
+
+Down to business!
+=================
+* Language?
+
+  - Core language
+
+    + C?
+    + C++? (Keegan's preference)
+    + Python?
+    + Go?
+    + Others?
+
+  - Scripting language for gameplay mechanics (I.E. Lua)?
+
+   + This would be really cool, but is probably overkill
+
+* How do we build code? 
+  - Impacted by chosen language
+
+  -  CMake? (Keegan's Preference)
+  - SCons?
+  - Make?
+  - Autotools
+
+
+* Supported platforms
+
+  - Impacts choice of language, choice of libraries, build system, compilers
+  - Choose one for initial development (Keegan votes Linux)
+  - Potential platforms (Keegan wants them all! eventually)
+
+   * Linux
+   * Mac
+   * Wind0wz
+
+* Continuous integration
+
+  - Impacted by chosen platforms
+  - Travis (Keegan's Preference)
+  - Roll your own (could be fun, but feels like Yak Shaving)
+  - Other cloud hosted CI services?
+
+* Library selection
+
+  - Platform Library
+
+    + Impacted by supported platforms and languages
+    + SDL2 (Can also do rendering)
+    + GLFW (Opens an OpenGL context)
+    + PyGame (built on top of SDL2)
+    + Other options?
+
+  - Rendering
+
+    * SDL2 rendering (simple API but not terribly capable)
+    * OpenGL (Uncharted territory, but lots of options!)
+
+  - File format libraries
+
+   + jsoncpp
+   + python json library
+   + Others
+
+ - Architecture libraries
+
+  + Entity component system
+
+   * entityx (C++) <- Keegan has used this one a little bit
+   * anax (C++)
+   * esper (Python)
+   * ecs (Python)
+   * ebs (Python)
+
+ - Unit tests
+
+  + Yes please
+  + Gtest/Gmock (C++)
+  + pytest (Python)
+
+* What sort of game is this anyway?
+
+ - Perspective
+
+  + Top down (Keegan's Preference)
+
+   - How many different directions can a character face?
+
+  + Isometric
+
+   - How many different directions can a character face?
+
+  + Side scroller
+
+ - Graphics
+
+  + Terrible programmer art (Keegan is 100% fine with this)
+  + ASCII
+  + ???
+
+ - How does time pass?
+
+  * Real time (Keegan's Preference)
+
+   - What does our update loop look like?
+
+    * Multithreaded (Not if Keegan has his way!)
+
+  * Turn based
+
+ - Levels/World
+
+ * How is the world built?
+
+  - By hand (The way that Mom used to make 'em)
+  - Procedural
+
+  * What do levels look like?
+
+   - Open outdoor area
+   - Dungeons
+   - etc.
+
+* Things that would be fun to do
+
+ - Fancy AI (behavior trees or similar)
+
