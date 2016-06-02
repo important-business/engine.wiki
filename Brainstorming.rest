@@ -6,32 +6,32 @@ Down to business!
 =================
 * Language?
 
-  - Core language
+  * Core language
 
-    + C?
-    + C++? (Keegan's preference)(Ryans's preference)
-    + Python?
-    + Go?
-    + Others?
+    * C?
+    * C++? (Keegan's preference)(Ryans's preference)
+    * Python?
+    * Go?
+    * Others?
 
-  - Scripting language for gameplay mechanics (I.E. Lua)?
+  * Scripting language for gameplay mechanics (I.E. Lua)?
 
-    + This would be really cool, but is probably overkill
+    * This would be really cool, but is probably overkill
 
 * How do we build code? 
-  - Impacted by chosen language
+  * Impacted by chosen language
 
-  - CMake? (Keegan's Preference) (Ryan's Onboard, but likes the idea of SCons)
-  - SCons? 
-  - Make?
-  - Autotools
+  * CMake? (Keegan's Preference) (Ryan's Onboard, but likes the idea of SCons)
+  * SCons? 
+  * Make?
+  * Autotools
 
 
 * Supported platforms
 
-  - Impacts choice of language, choice of libraries, build system, compilers
-  - Choose one for initial development (Keegan votes Linux) (Ryan would like to try OSX in parallel)
-  - Potential platforms (Keegan wants them all! eventually)
+  * Impacts choice of language, choice of libraries, build system, compilers
+  * Choose one for initial development (Keegan votes Linux) (Ryan would like to try OSX in parallel)
+  * Potential platforms (Keegan wants them all! eventually)
 
     * Linux
     * Mac
@@ -39,38 +39,38 @@ Down to business!
 
 * Continuous integration
 
-  - Impacted by chosen platforms
-  - Travis (Keegan's Preference) (Ryan's Preference)
-  - Appveyor (we will be a good idea in the future since it's for Windows)
-  - Roll your own (could be fun, but feels like Yak Shaving)
-  - Other cloud hosted CI services?
+  * Impacted by chosen platforms
+  * Travis (Keegan's Preference) (Ryan's Preference)
+  * Appveyor (we will be a good idea in the future since it's for Windows)
+  * Roll your own (could be fun, but feels like Yak Shaving)
+  * Other cloud hosted CI services?
 
 * Library selection
 
-  - Platform Library
+  * Platform Library
 
-    + Impacted by supported platforms and languages
-    + SDL2 (Can also do rendering) (Ryan like the idea of this)
-    + GLFW (Opens an OpenGL context)
-    + PyGame (built on top of SDL2)
-    + Other options?
+    * Impacted by supported platforms and languages
+    * SDL2 (Can also do rendering) (Ryan like the idea of this)
+    * GLFW (Opens an OpenGL context)
+    * PyGame (built on top of SDL2)
+    * Other options?
 
-  - Rendering
+  * Rendering
 
     * SDL2 rendering (simple API but not terribly capable)
     * OpenGL (Uncharted territory, but lots of options!)
 
-  - File format libraries
+  * File format libraries
 
-    + jsoncpp
-    + python json library
-    + yaml?
-    + toml? (RC: I like the format of this one)
-    + Others
+    * jsoncpp
+    * python json library
+    * yaml?
+    * toml? (RC: I like the format of this one)
+    * Others
 
-  - Architecture libraries
+  * Architecture libraries
 
-  + Entity component system
+  * Entity component system
 
     * entityx (C++) <- Keegan has used this one a little bit
     * anax (C++)
@@ -78,37 +78,37 @@ Down to business!
     * ecs (Python)
     * ebs (Python)
 
-  - Unit tests
+  * Unit tests
 
-    + Yes please
-    + Gtest/Gmock (C++)
-    + pytest (Python)
+    * Yes please
+    * Gtest/Gmock (C++)
+    * pytest (Python)
 
 * What sort of game is this anyway?
 
-  - Perspective
+  * Perspective
 
-    + Top down (Keegan's Preference) (Ryan's Preference)
+    * Top down (Keegan's Preference) (Ryan's Preference)
 
-      - How many different directions can a character face?
+      * How many different directions can a character face?
 
-    + Isometric
+    * Isometric
 
-      - How many different directions can a character face?
+      * How many different directions can a character face?
 
-  + Side scroller
+  * Side scroller
 
-  - Graphics
+  * Graphics
 
-    + Terrible programmer art (Keegan is 100% fine with this)
-    + ASCII
-    + ???
+    * Terrible programmer art (Keegan is 100% fine with this)
+    * ASCII
+    * ???
 
-  - How does time pass?
+  * How does time pass?
 
     * Real time (Keegan's Preference) (Ryan's Preference)
 
-  - What does our update loop look like?
+  * What does our update loop look like?
 
     * Multithreaded (Not if Keegan has his way!)
 
@@ -118,16 +118,16 @@ Levels/World
 
 * How is the world built?
 
-  - By hand (The way that Mom used to make 'em)
-  - Procedural
+  * By hand (The way that Mom used to make 'em)
+  * Procedural
 
 * What do levels look like?
 
-  - Open outdoor area
-  - Dungeons
-  - etc.
+  * Open outdoor area
+  * Dungeons
+  * etc.
 
 * Things that would be fun to do
 
-  - Fancy AI (behavior trees or similar)
+  * Fancy AI (behavior trees or similar)
 
