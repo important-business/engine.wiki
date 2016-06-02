@@ -9,7 +9,7 @@ Down to business!
   - Core language
 
     + C?
-    + C++? (Keegan's preference)
+    + C++? (Keegan's preference)(Ryans's preference)
     + Python?
     + Go?
     + Others?
@@ -21,8 +21,8 @@ Down to business!
 * How do we build code? 
   - Impacted by chosen language
 
-  -  CMake? (Keegan's Preference)
-  - SCons?
+  - CMake? (Keegan's Preference) (Ryan's Onboard, but likes the idea of SCons)
+  - SCons? 
   - Make?
   - Autotools
 
@@ -30,7 +30,7 @@ Down to business!
 * Supported platforms
 
   - Impacts choice of language, choice of libraries, build system, compilers
-  - Choose one for initial development (Keegan votes Linux)
+  - Choose one for initial development (Keegan votes Linux) (Ryan would like to try OSX in parallel)
   - Potential platforms (Keegan wants them all! eventually)
 
     * Linux
@@ -40,7 +40,8 @@ Down to business!
 * Continuous integration
 
   - Impacted by chosen platforms
-  - Travis (Keegan's Preference)
+  - Travis (Keegan's Preference) (Ryan's Preference)
+  - Appveyor (we will be a good idea in the future since it's for Windows)
   - Roll your own (could be fun, but feels like Yak Shaving)
   - Other cloud hosted CI services?
 
@@ -49,7 +50,7 @@ Down to business!
   - Platform Library
 
     + Impacted by supported platforms and languages
-    + SDL2 (Can also do rendering)
+    + SDL2 (Can also do rendering) (Ryan like the idea of this)
     + GLFW (Opens an OpenGL context)
     + PyGame (built on top of SDL2)
     + Other options?
@@ -63,6 +64,8 @@ Down to business!
 
     + jsoncpp
     + python json library
+    + yaml?
+    + toml? (RC: I like the format of this one)
     + Others
 
   - Architecture libraries
@@ -85,7 +88,7 @@ Down to business!
 
   - Perspective
 
-    + Top down (Keegan's Preference)
+    + Top down (Keegan's Preference) (Ryan's Preference)
 
       - How many different directions can a character face?
 
@@ -103,15 +106,15 @@ Down to business!
 
   - How does time pass?
 
-    * Real time (Keegan's Preference)
+    * Real time (Keegan's Preference) (Ryan's Preference)
 
-      - What does our update loop look like?
+  - What does our update loop look like?
 
-      - Multithreaded (Not if Keegan has his way!)
+    * Multithreaded (Not if Keegan has his way!)
 
     * Turn based
 
-  - Levels/World
+Levels/World
 
 * How is the world built?
 
