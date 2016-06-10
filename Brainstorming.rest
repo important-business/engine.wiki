@@ -18,11 +18,11 @@ Down to business!
 
     * This would be really cool, but is probably overkill
 
-* How do we build code? 
+* How do we build code?
   * Impacted by chosen language
 
   * CMake? (Keegan's Preference) (Ryan's Onboard, but likes the idea of SCons)
-  * SCons? 
+  * SCons?
   * Make?
   * Autotools
 
