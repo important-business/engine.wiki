@@ -1,3 +1,10 @@
+# Examples
+## Entity Component Systems
+ * [Entity Component Systems Shootout: EntityX, Anax, Artemis (C++)](http://tilemapkit.com/2015/10/entity-component-systems-compared-benchmarked-entityx-anax-artemis/) - A comparison of some popular entity component systems
+
+## Infrastructure
+ * [Battleship](https://github.com/zer0main/battleship) - Has examples of cross compiling for Windows using MXE in Travis. Also uses Travis to deploy build artifacts for releases.
+
 # Tutorials
 ## OpenGL
 * [Learn OpenGL](http://www.learnopengl.com/#!Introduction) - Uses GLFW3
