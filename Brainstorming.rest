@@ -5,8 +5,8 @@ This is really just a list of things that we should think about if we want to do
 Game ideas
 =================
 * Beard growing based character progression
- * Unlock new beard-based powers - scratchiness, swinging over chasms, flight
- * Sweet title - Beard Boy and the Curse of the Gander (TM)
+  * Unlock new beard-based powers - scratchiness, swinging over chasms, flight
+  * Sweet title - Beard Boy and the Curse of the Gander (TM)
 
 Down to business!
 =================
