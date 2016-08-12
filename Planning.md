@@ -20,8 +20,8 @@
     * Resource Management
     * Input
  1. Logging and Refactoring
- 1. Collision with basic game world
  1. Collision with other entities
+ 1. Collision with basic game world
   * Basic AI + collision
   ```
 for collider1 in colliders:
